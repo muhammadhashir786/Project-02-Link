@@ -1,0 +1,996 @@
+/* Basi(c Properties To All Elements  */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: SF Pro Text, SF Pro Icons, Helvetica Neue, Helvetica, Arial,
+    sans-serif;
+}
+
+/* Navbar */
+
+.navbar {
+  width: 100%;
+  height: 44px;
+
+  /* background-color: #161617cc;
+  background-color: rgba(22, 22, 23, 0.8);
+  background-color: black; */
+
+  background-color: #1c1c1c;
+  background-color: black;
+
+  color: rgba(255, 255, 255, 0.8);
+
+  font-size: 12px;
+  /* font-weight: 400; */
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+}
+
+.nav-items {
+  cursor: pointer;
+}
+
+/* apple image logo */
+
+.app-logo {
+  height: 16px;
+  width: 16px;
+}
+
+/* links in navbar */
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 35px;
+  font-size: 12px;
+  font-weight: lighter;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.search-icon {
+  height: 13px;
+  width: 13px;
+  /* font-weight: lighter; */
+}
+
+/* cart 2 */
+
+.cart2 {
+  height: 18px;
+  width: 18px;
+}
+
+/* panel  */
+
+.panel {
+  background-color: #1c1c1c;
+  color: white;
+  font-size: 14px;
+  padding: 18px 0;
+
+  height: 52px;
+  text-align: center;
+}
+
+.panel a {
+  color: rgb(41, 151, 255);
+  text-decoration: none;
+}
+
+.panel a:hover {
+  text-decoration: underline rgb(41, 151, 255) solid;
+}
+/* Hero Section first image */
+
+.hero-section {
+  background-image: url("Web\ Img/hero iphone large wide screen.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  height: 690px;
+  width: 100%;
+
+  color: white;
+  text-align: center;
+
+  padding-top: 53px;
+}
+
+.hero-section h1 {
+  font-size: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-section p {
+  margin-top: 8px;
+  margin-bottom: 18px;
+  font-size: 26px;
+}
+
+button {
+  background-color: #0071e3;
+  border: none;
+  height: 40px;
+  width: 130px;
+  border-radius: 30px;
+  color: white;
+
+  font-size: 17px;
+  font-weight: 400;
+}
+
+.btn1 {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.btn2 {
+  width: 70px;
+  background-color: transparent;
+  color: #0071e3;
+  border: 1px solid #0071e3;
+}
+
+.btn2:hover {
+  background-color: #0071e3;
+  color: white;
+  cursor: pointer;
+}
+
+/* iPhone Air Image 2 */
+
+.image-2 {
+  background-image: url("Web\ Img/iphone air image large.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 690px;
+
+  text-align: center;
+  padding-top: 53px;
+
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+.image-2 h1 {
+  font-size: 52px;
+}
+
+.image h1 {
+  font-weight: 200;
+}
+
+.image-2 p {
+  font-size: 27px;
+}
+
+.image-2 .p1 {
+  margin-top: 6px;
+}
+
+.image-2 .p2 {
+  margin-bottom: 18px;
+}
+
+.image-2 button {
+  background-color: #0071e3;
+  border: none;
+  height: 40px;
+  width: 130px;
+  border-radius: 30px;
+  color: white;
+  font-size: 17px;
+  font-weight: 400;
+}
+
+.image-2 .btn1 {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.image-2 .btn2 {
+  width: 70px;
+  background-color: transparent;
+  color: #0071e3;
+  border: 1px solid #0071e3;
+}
+
+.image-2 .btn2:hover {
+  background-color: #0071e3;
+  color: white;
+  cursor: pointer;
+}
+
+/* MacBook Image 3 */
+
+/* .mac-image {
+  background-image: url("Images/macbook\ image\ 3.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 580px;
+  color: white;
+
+  text-align: center;
+  padding-top: 53px;
+}
+
+.mac-image h1 {
+  font-size: 52px;
+}
+
+.mac-image p {
+  font-size: 27px;
+  margin-top: 6px;
+  margin-bottom: 20px;
+} */
+
+/* iPad Air Image 4  */
+
+.ipad-image {
+  background-image: url("Web\ Img/ipad air image.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 690px;
+  color: black;
+
+  text-align: center;
+  padding-top: 58px;
+}
+
+.ipad-image h1 {
+  font-size: 52px;
+}
+
+.ipad-image p {
+  font-size: 27px;
+  margin-top: 12px;
+  margin-bottom: 20px;
+}
+
+.ipad-image .btn1 {
+  color: white;
+}
+
+/* double image */
+
+.container2 {
+  background-color: white;
+  /* width: 100%; */
+  display: flex;
+  padding: 12px;
+  padding-top: 0;
+  gap: 12px;
+}
+
+.box {
+  height: 570px;
+  width: 99%;
+  text-align: center;
+  padding-top: 50px;
+  justify-content: space-between;
+}
+
+.box4 {
+  background-image: url("Images/macbook\ image\ 3.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.box3 {
+  color: white;
+  background-image: url("Images/apple\ image\ 5.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.box3 .p2 {
+  color: white;
+}
+.box h2 {
+  font-size: 37px;
+  color: white;
+}
+
+.box .p2 {
+  margin-top: 6px;
+  color: white;
+}
+
+.box p {
+  font-size: 20px;
+}
+
+.box .p1 {
+  margin-top: 6px;
+}
+
+.box .p2 {
+  margin-bottom: 18px;
+}
+
+.box .btn1 {
+  width: 100px;
+  height: 35px;
+  font-size: 13px;
+}
+
+.box .btn2 {
+  width: 60px;
+  height: 35px;
+  font-size: 13px;
+}
+
+.container1 {
+  background-color: white;
+  /* width: 100%; */
+  display: flex;
+  padding: 12px;
+  gap: 12px;
+}
+
+.box2 {
+  background-image: url("Images/apple\ image\ 6.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.box1 {
+  background-image: url("Images/apple\ image\ 7.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.box1 h2 {
+  color: black;
+}
+
+.box .p2 {
+  color: black;
+}
+/* container 3 */
+
+.container3 {
+  background-color: white;
+  /* width: 100%; */
+  display: flex;
+  padding: 12px;
+  padding-top: 0;
+  gap: 12px;
+}
+
+.box5 {
+  background-image: url("Images/apple\ image\ 8.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.box6 {
+  background-image: url("Images/apple\ image\ 9.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.box5 sup {
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.box5 .btn1 {
+  width: 140px;
+}
+
+.box6 .btn2 {
+  width: 100px;
+}
+
+.ipad-pro .p2 {
+  color: white;
+}
+
+.box5 .p2 {
+  margin-top: 0;
+}
+
+.box6 .p2 {
+  margin-top: 0;
+}
+
+.container3 .p1 {
+  margin-top: 8px;
+}
+
+.container3 .p2 {
+  margin-bottom: 14px;
+}
+
+/* Footer */
+
+footer {
+  width: 100%;
+  font-size: 12px;
+  color: #0000008f;
+  background-color: #f5f5f7;
+
+  /* display: flex; */
+  /* margin: 0 auto; */
+
+  /* align-items: center;
+  justify-content: center;
+  text-align: center; */
+}
+
+.foot-cont {
+  padding: 0px 22px;
+
+  text-align: left;
+  align-items: center;
+  justify-content: center;
+
+  /* display: flex;
+  flex-direction: column; */
+
+  width: 51%;
+  margin: auto;
+
+  margin: 0;
+  width: 100%;
+  padding: 0px 25%;
+}
+
+@media (max-width: 1280px) {
+  .foot-cont {
+    padding: 0px 156px;
+  }
+
+  .foot-flex {
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 1068px) {
+  .foot-cont {
+    padding: 0px 22px;
+  }
+}
+
+@media (min-width: 834px) {
+  .list hr {
+    display: none;
+  }
+}
+
+@media (max-width: 834px) {
+  .foot-cont {
+    padding: 0px 5px;
+  }
+
+  .foot-last hr {
+    display: none;
+  }
+}
+
+.list hr {
+  width: 111%;
+}
+
+.footer-text {
+  padding-top: 17px;
+  padding-bottom: 11px;
+  width: 100%;
+
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-text li {
+  padding-bottom: 0.8em;
+}
+
+footer hr {
+  width: 70%;
+  /* color: black; */
+}
+
+footer ul {
+  list-style: none;
+}
+
+.list {
+  width: 100%;
+  font-size: 12px;
+  line-height: 2.333373;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  font-family: "SF Pro Text", "Myriad Set Pro", "SF Pro Icons",
+    "Apple Legacy Chevron", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+  display: flex;
+  /* flex-wrap: nowrap; */
+  padding-top: 10px;
+}
+
+.list p {
+  color: #000000e0;
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+.list-box {
+  width: 90%;
+}
+
+.foot-last {
+  width: 69%;
+  width: 100%;
+  padding-top: 37px;
+  padding-bottom: 11px;
+}
+
+.foot-last hr {
+  margin-top: 20px;
+  width: 100%;
+}
+
+.foot-flex {
+  display: flex;
+  gap: 105px;
+  margin: 18px 0;
+}
+
+/* Media Queries */
+
+/* for navbar */
+
+@media (max-width: 1068px) {
+  .navbar,
+  .navbar ul {
+    gap: 20px;
+    justify-content: space-evenly;
+  }
+}
+
+@media (min-width: 834px) {
+  .menu {
+    display: none;
+  }
+}
+
+@media (max-width: 833px) {
+  .navbar {
+    height: 48px;
+    justify-content: space-evenly;
+  }
+
+  .navbar .right-items {
+    align-items: right;
+    justify-content: right;
+  }
+
+  .navbar ul {
+    display: none;
+  }
+
+  .app-logo {
+    height: 18px;
+    width: 18px;
+    align-items: left;
+  }
+
+  .search-icon {
+    height: 16px;
+    width: 16px;
+    /* font-weight: lighter; */
+  }
+
+  /* cart 2 */
+
+  .cart2 {
+    height: 22px;
+    width: 22px;
+  }
+
+  .menu {
+    height: 25px;
+    width: 22px;
+  }
+}
+
+/* panel */
+
+@media (max-width: 733px) {
+  .panel {
+    height: 66px;
+    display: flex;
+    justify-content: center;
+
+    /* align-items: center; */
+    /* text-align: center; */
+  }
+
+  .panel p {
+    width: 325px;
+  }
+}
+
+/* Hero Section first image */
+
+@media (min-width: 734px) and (max-width: 1068px) {
+  .hero-section {
+    background-image: url("Web\ Img/hero iphone small.jpg");
+    height: 580px;
+    padding-top: 65px;
+  }
+
+  .hero-section h1 {
+    font-size: 43px;
+  }
+
+  .hero-section p {
+    margin-top: 8px;
+    margin-bottom: 15px;
+    font-size: 23px;
+  }
+}
+
+@media (max-width: 733px) {
+  .hero-section {
+    background-image: url("Web\ Img/hero iphone mobile.jpg");
+    height: 500px;
+    padding-top: 38px;
+  }
+
+  .hero-section h1 {
+    font-size: 30px;
+  }
+
+  .hero-section p {
+    margin-top: 8px;
+    margin-bottom: 15px;
+    font-size: 18px;
+  }
+
+  .hero-section button {
+    font-size: 14px;
+    height: 35px;
+    width: 105px;
+  }
+
+  .hero-section .btn2 {
+    width: 60px;
+  }
+}
+
+/* Hero Section 2nd image */
+
+@media (min-width: 734px) and (max-width: 1068px) {
+  .image-2 {
+    background-image: url("Web\ Img/hero image 3 medium.jpg");
+    height: 650px;
+    padding-top: 60px;
+  }
+
+  .image-2 h1 {
+    font-size: 44px;
+  }
+
+  .image-2 p {
+    font-size: 23px;
+  }
+}
+
+@media (max-width: 733px) {
+  .image-2 {
+    background-image: url("Web\ Img/hero image 3 small.jpg");
+    height: 500px;
+    padding-top: 40px;
+  }
+
+  .image-2 h1 {
+    font-size: 30px;
+  }
+
+  .image-2 p {
+    font-size: 18px;
+  }
+
+  .image-2 .btn1 {
+    height: 35px;
+    font-size: 14px;
+    color: white;
+    width: 110px;
+  }
+
+  .image-2 .btn2 {
+    height: 35px;
+    width: 60px;
+    font-size: 14px;
+  }
+}
+
+/* Hero section image 3 */
+
+@media (min-width: 734px) and (max-width: 1068px) {
+  .ipad-image {
+    background-image: url("Web\ Img/3. ipad air image medium.jpg");
+    height: 650px;
+    padding-top: 65px;
+  }
+
+  .ipad-image img {
+    height: 38px;
+  }
+
+  .ipad-image p {
+    font-size: 23px;
+    margin-top: 12px;
+    margin-bottom: 20px;
+  }
+
+  .ipad-image .btn1 {
+    color: white;
+  }
+}
+
+@media (max-width: 733px) {
+  .ipad-image {
+    background-image: url("Web\ Img/3. ipad air image small .jpg");
+    /* background-size: cover; */
+    /* background-position: top; */
+    height: 500px;
+    padding-top: 40px;
+  }
+
+  .ipad-image img {
+    height: 25px;
+  }
+
+  .ipad-image p {
+    font-size: 18px;
+    margin-bottom: 15px;
+    margin-top: 8px;
+  }
+
+  .ipad-image button {
+    font-size: 15px;
+    height: 35px;
+    width: 110px;
+  }
+
+  .ipad-image .btn2 {
+    width: 60px;
+  }
+}
+
+/* @media (max-width: 1068px) {
+
+  .hero-section {
+    background-image: url("Images/Header\ Image\ 1/1.1.jpg");
+    padding-top: 53px;
+  }
+
+  h1 {
+    font-size: 50px;
+  }
+
+  .hero-section p {
+    margin-top: 8px;
+    margin-bottom: 18px;
+    font-size: 26px;
+  }
+} */
+
+/* Repsonsive 2 double image */
+
+/* width: 1068 */
+
+@media (max-width: 1068px) {
+  .box1 {
+    background-image: url("Web\ Img/airpods pro image medium.jpg");
+    height: 491px;
+  }
+
+  .container1 .box2 {
+    background-color: url("Web\ Img/Apple Watch 11 Medium Small 733.jpg");
+    background-color: url("Web\ Img/Apple Watch 11 Medium Image 1068.jpg");
+    height: 491px;
+    /* width: 100%; */
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+
+  .container1 .apple-watch {
+    width: 230px;
+  }
+  .box3 {
+    background-image: url("Web\ Img/ipad pro medium.jpg");
+    height: 491px;
+  }
+
+  .box4 {
+    background-image: url("Web\ Img/macbook medium.jpg");
+    height: 491px;
+  }
+
+  .box5 {
+    background-image: url("Web\ Img/apple trade in medium.jpg");
+    height: 491px;
+  }
+
+  .box6 {
+    background-image: url("Web\ Img/apple card medium.jpg");
+    height: 491px;
+  }
+
+  .box h2 {
+    font-size: 30px;
+  }
+
+  .box p {
+    font-size: 18px;
+  }
+
+  .box .p2 {
+    margin-top: 0px;
+  }
+
+  .margin-top-p .p2 {
+    margin-top: 7px;
+  }
+
+  .box {
+    padding-top: 45px;
+  }
+}
+
+/* width: 734px */
+
+@media (max-width: 733px) {
+  .container1 {
+    display: flex;
+    flex-direction: column;
+    padding: 0px;
+    padding-top: 12px;
+  }
+
+  .box {
+    padding-top: 40px;
+  }
+
+  .box1 {
+    background-image: url("Web\ Img/airpods pro image small.jpg");
+    width: 100%;
+    height: 500px;
+  }
+
+  .box2 {
+    background-image: url("Web\ Img/apple watch small.jpg");
+    width: 100%;
+    height: 500px;
+  }
+
+  .box2 .apple-watch {
+    width: 225px;
+    margin-bottom: 8px;
+  }
+
+  .container1 .margin-top-p .p2 {
+    width: 100%;
+    text-align: center;
+    margin: 0;
+  }
+
+  .box2 button {
+    margin-top: 16px;
+  }
+
+  .container2,
+  .container3 {
+    display: flex;
+    flex-direction: column;
+    padding: 0px;
+    padding-top: 12px;
+  }
+
+  .box {
+    padding-top: 40px;
+  }
+
+  .box5 {
+    background-image: url("Web\ Img/apple trade in small.jpg");
+    width: 100%;
+    height: 500px;
+  }
+
+  .box6 {
+    background-image: url("Web\ Img/apple card small.jpg");
+    width: 100%;
+    height: 500px;
+    margin-bottom: 12px;
+  }
+
+  .box3 .ipad-pro {
+    width: 225px;
+    margin: auto;
+    margin-bottom: 8px;
+    font-size: 28px;
+  }
+
+  .margin-top-p .p2 {
+    width: 22%;
+    margin: auto;
+  }
+
+  .box4 button {
+    margin-top: 16px;
+  }
+
+  .mac .p2 {
+    margin-top: 8px;
+    width: 100%;
+  }
+
+  .container3 .trade-in {
+    width: 125px;
+    text-align: center;
+  }
+
+  .container3 p {
+    font-size: 19px;
+  }
+
+  .container3 .card {
+    width: 88px;
+  }
+
+  /* .container3 button {
+    text-align: center;
+  } */
+
+  .box6 p {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 833px) {
+  .list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .list p {
+    color: #0000008f;
+  }
+
+  .list li {
+    display: none;
+  }
+
+  footer {
+    /* margin: 0px;
+    width: 100%; */
+
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .foot-flex {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+footer hr {
+  width: 100%;
+}
